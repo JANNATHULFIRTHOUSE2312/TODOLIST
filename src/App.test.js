@@ -1,8 +1,18 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from '@testing-library/react'
+import App from './App'
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
-});
+describe('Todo App Test Suite', () => {
+
+  test('renders Todo title', () => {
+    render(<App />)
+    expect(screen.getByText(/todo/i)).toBeInTheDocument()
+  })
+
+  test('renders input box', () => {
+    render(<App />)
+    expect(
+      screen.getByPlaceholderText(/currently typing/i)
+    ).toBeInTheDocument()
+  })
+
+})

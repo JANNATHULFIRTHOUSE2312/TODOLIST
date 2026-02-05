@@ -2,7 +2,6 @@ import { useTodos } from "../context/TodoContext";
 
 function TodoItem({ todo }) {
   const { toggleTodo, deleteTodo } = useTodos();
-
   return (
     <div className="todo-item">
       <div
@@ -16,5 +15,4 @@ function TodoItem({ todo }) {
     </div>
   );
 }
-
 export default TodoItem;
