@@ -5,7 +5,7 @@ jest.mock('../components/TodoItem', () => ({ todo }) => (
   <div data-testid="todo-item">{todo.text}</div>
 ))
 
-// 🔴 Mock Todo Context
+// Mock Todo Context
 const mockSetFilter = jest.fn()
 const mockClearCompleted = jest.fn()
 
